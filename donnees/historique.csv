@@ -1,2 +1,4 @@
 fuel,seller_type,transmission,owner,marque,year,km_driven,mileage,engine,max_power,seats,prix_estime
 Petrol,Individual,Manual,First Owner,Lexus,2010,15000,12.0,2300,230.0,4,2171239
+Diesel,Dealer,Automatic,First Owner,Audi,2000,2000,30.0,3000,35.0,5,174535
+Diesel,Dealer,Automatic,First Owner,Audi,2000,1500,30.0,626,340.0,5,3938595
